@@ -44,7 +44,7 @@
     <circle cx="56" cy="58" r="4" fill="#bba3ff"/>
     <text x="71" y="64" fill="#ccbaff" font-size="17" font-family="monospace" letter-spacing="2">@mstxttner</text>
     <text x="49" y="156" fill="#faf7ff" font-size="94" font-weight="700" font-family="system-ui, sans-serif" letter-spacing="-5">Mathéo<tspan fill="#ae8dff">.</tspan></text>
-    <text x="53" y="206" fill="#ddd1f5" font-size="22" font-family="monospace">Swift · C · Python</text>
+    <text x="53" y="206" fill="#ddd1f5" font-size="22" font-family="monospace">C · Python</text>
   </g>
   <rect x="1" y="1" width="958" height="268" rx="26" fill="none" stroke="#9e81e1" stroke-opacity=".52"/>
 </svg>
