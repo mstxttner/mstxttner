@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Mathéo / mstxttner — macOS apps, command-line tools, and automation" />
+<img src="assets/profile-banner.svg" width="100%" alt="Mathéo / mstxttner — macOS apps, command-line tools, and automation" />
 
 ## Hey, I’m Mathéo 👋
 
